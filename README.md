@@ -46,13 +46,13 @@ Cats Elise and Daisy, and their guardian dragons of all realities, are here buil
 
 ![LaegnaLettersInLaeTaoSymbolCatsAndDragonsIOAE](LaegnaLettersInLaeTaoSymbolCatsAndDragonsIOAE.jpg)
 
-# Myth 6
-
-Suddenly, the Mathematical cats Daisy and Elise watch Goddess of Mother Earth Freya with amaze, form the Laegna Ship and start taking her somewhere:
+<br>
 
 ![LaegnaLettersInLaeTaoSymbolCatsAndDragonsIOAEB](LaegnaLettersInLaeTaoSymbolCatsAndDragonsIOAEB.jpg)
 
-<br>
+# Myth 6
+
+Suddenly, the Mathematical cats Daisy and Elise watch Goddess of Mother Earth Freya with amaze, form the Laegna Ship and start taking her somewhere:
 
 ![LaegnaShipDaisyEliseMathCatsWithFreyaGoddess](LaegnaShipDaisyEliseMathCatsWithFreyaGoddess.jpg)
 
