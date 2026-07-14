@@ -1,5 +1,7 @@
 This gallery is going to be art on Laegna home page: https://spireason.neocities.org/.
 
+(laegna mythos here is basically artistic project of Laegna, and it represents internally very consistent surrealism and mathematical symbolism - blue and red cat represent opposite, playing forces in cosmos, and rather mathematical)
+
 # Myth 1: Cosmic Mathscapes - forces playing like cats, just in endless fushion.
 
 Daisy and Elise are the Laegna mythological R and T, Blue-Cool Daisy overcoming the Negative by melting and transforming the Dark, Red-Hot Elise undercoming the Positive by Love in the Light.
